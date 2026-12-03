@@ -1,6 +1,6 @@
-<p align="center">
+<div align="center">
   <img src="assets/oxbow.png" alt="Oxbow: Your database client. Your agent’s, too. A schema diagram of a bookshop database in the Oxbow window." width="100%">
-</p>
+</div>
 
 <p align="center">
   <a href="https://github.com/oxbow-app/releases/releases/latest/download/Oxbow-macOS-arm64.dmg"><strong>Download for macOS</strong></a>
@@ -34,32 +34,49 @@ review as pending edits.
 ## Features
 
 - **SQL editor** — Completion that reads aliases, Format SQL, saved queries that save themselves, and one result tab
-  per statement. Run the statement under the cursor, or all of them.
-- **Big results** — Past 10,000 rows, Fetch More and Fetch All read on from the same run, without running the query
-  again.
+  per statement. Run the statement under the cursor, or all of them. Mistakes such as a misspelled column are
+  marked before you run, `:name` parameters are asked for when you run, and `.sql` files open and save.
+- **Open Anything** — Jump to any table, view, function or saved query by typing part of its name.
+- **Explain** — A statement’s plan as a tree, Explain Analyze for statements that only read, and indexes worth
+  adding, opened as SQL for you to run.
+- **Manual commit** — Run statements in an open transaction, then Commit or Roll Back.
+- **Results** — Sort from the column headers; hide, pin and find columns; see the count, sum, average, min and max of
+  a selection. Follow a foreign key to the row it points at, or to the rows that point back. JSON opens as a tree
+  and image bytes as an image. Past 10,000 rows, Fetch More and Fetch All read on from the same run.
 - **Data editing** — Edit, insert and delete rows, in a table or in the result of a query on one table. Each change
   waits as pending with Preview SQL, and Save runs them all in one transaction.
-- **Table pages** — Jump to any page, see the row count the database estimates, and Count Rows for the exact number.
+- **Table pages** — Jump to any page, filter with recent filters at hand, and Count Rows when you need the exact number.
+- **Search data** — Find a value in every table of the database.
 - **Schema diagram** — Open any schema as a diagram, with foreign keys drawn as relations. Edit it there: tables,
-  columns, indexes, foreign keys and comments, applied only when you say so.
+  columns, indexes, foreign keys and comments, applied only when you say so. Export it as PNG or SVG.
 - **Structure** — Columns, keys, indexes, checks and triggers of a table on one page, with its DDL one click away.
-- **Import and export** — Bring CSV, TSV, Excel or JSON into a table; save results as CSV, Excel, JSON, SQL, Markdown
-  and more.
+- **Functions, procedures and triggers** — Open them in their own tab, edit them and apply the change in a
+  transaction.
+- **Import and export** — Bring CSV, TSV, Excel or JSON into a table, with CSV and TSV read in any common encoding;
+  save results as CSV, Excel, JSON, SQL, Markdown and more, with your last options remembered.
+- **Backup and restore** — Back up a database to a file and restore it, without the engines’ dump tools.
+- **Server** — See the server’s processes and cancel or end them; create databases and users, and grant or revoke
+  their privileges.
 - **History** — Every statement you run, with its time and rows.
-- **Connections** — Paste a connection URL or fill in the form. Search them and organize them in groups. TLS with
-  client certificates, SSH tunnels, SQLite files, and passwords kept in the macOS Keychain, the Windows Credential
-  Manager or your Linux keyring (GNOME Keyring or KWallet).
-- **Light and dark** — Or follow the system.
+- **Connections** — Saved connections in a sidebar, searchable and in groups. Paste a connection URL, fill in the
+  form, or import them from other apps and client files. Read-only connections, TLS with client certificates, SSH
+  tunnels and SQLite files. When a connection fails, Oxbow says why and what to check. Passwords stay in the macOS
+  Keychain, the Windows Credential Manager or your Linux keyring (GNOME Keyring or KWallet).
+- **Your way** — Light, dark or the system’s; zoom; the code font and its sizes; and Oxbow can reopen your last
+  connection.
 
 ## Built-in MCP server
 
 Let Claude Code, Claude Desktop, Cursor, Codex, Windsurf, Antigravity or Gemini CLI work with your databases.
-Add Oxbow to them in one click from **Settings › Agents**; any other MCP client can be added by hand.
+Add Oxbow to them in one click from **Apps** in Settings, including other accounts of Claude Code, Codex and
+Gemini CLI; any other MCP client can be added by hand. Each connection has its own page in the Settings sidebar.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/mcp-light.webp">
-  <img src="assets/mcp.webp" alt="Settings › Agents on Apps: the server on, with Claude Code and Claude Desktop added and Cursor, Codex, Windsurf, Antigravity and Gemini CLI ready to add." width="640">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/mcp-light.webp">
+    <img src="assets/mcp.webp" alt="Settings on Bookshop: agents may read it (Read Only), what that allows, Review in Oxbow and Open in Editor turned on, and agents logging in as a user that can only read." width="640">
+  </picture>
+</div>
 
 - **Off until you share.** The server and every connection start off, and each connection is shared on its own.
 - **You choose what each connection allows.** Schema only, Read Only queries, or Read & Write for single row
