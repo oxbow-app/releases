@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/oxbow.png" alt="Oxbow: Your database client. Your agent’s, too. A schema diagram of a bookshop database in the Oxbow window." width="100%">
+  <img src="assets/oxbow.png" alt="Oxbow: Agents in your database. You pick how far. A schema diagram of a bookshop database in the Oxbow window." width="100%">
 </div>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 # Oxbow
 
-**Your database client. Your agent’s, too.**
+**Agents in your database. You pick how far.**
 
 Oxbow is a desktop database client with a built-in MCP server. Write queries, edit rows and review every change.
 AI agents connected over MCP get only what you share: writes run only on connections you allow, or wait for your
